@@ -1,0 +1,216 @@
+/* Paleta de cores:
+
+Background: #212121;
+Buttons: #f9f9f9;
+Text: #ffffff;
+
+*/
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    opacity: 1;
+    background-color: #212121;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* Header */
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    height: 24px;
+    width: 24px;
+}
+
+/* Botões do topo */
+.right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.entrar, .cadastro {
+    border-radius: 25px;
+    height: 35px;
+    font-weight: 600;
+}
+
+.entrar {
+    background-color: #f9f9f9;
+    color: #212121;
+    width: 65px;
+    border: none;
+}
+
+.cadastro {
+    background-color: transparent;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+    color: white;
+    width: 200px;
+    font-weight: 750;
+}
+
+.questionMark {
+    height: 25px;
+    width: 25px;
+}
+
+/* Seção central */
+.s1 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+}
+
+h1 {
+    margin-top: 10vh;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+h3 {
+    color: white;
+}
+
+/* Input central */
+.center {
+    background-color: #303030;
+    border: none;
+    width: 90%;
+    max-width: 750px;
+    margin: 2rem auto;
+    border-radius: 25px;
+    padding: 1rem;
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.input {
+    width: 100%;
+    color: white;
+    background-color: transparent;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+input:focus {
+    outline: none;
+}
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Botões abaixo do input */
+.btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+.btns svg {
+    height: 20px;
+    width: 20px;
+    margin-right: 5px;
+}
+
+.btns button {
+    height: 35px;
+    padding: 0 1rem;
+    color: whitesmoke;
+    background-color: transparent;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+    border-radius: 15px;
+    font-size: 0.8rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button:hover {
+    border: 1px solid rgba(128, 128, 128, 0.8);
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+/* Ícone de voz */
+.voz {
+    display: inline-block;
+    margin-left: auto;
+    margin-right: 1rem;
+}
+
+/* Texto final */
+p {
+    width: 100%;
+    position: absolute;
+    bottom: 5px;
+    font-size: 1rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .cadastro {
+        width: 140px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        margin-top: 5vh;
+    }
+
+    .center {
+        width: 95%;
+    }
+
+    .voz {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+
+    .btns {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .right {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .cadastro, .entrar {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    .btns button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .voz {
+        display: block;
+        text-align: center;
+        margin: 1rem auto 0 auto;
+    }
+}
